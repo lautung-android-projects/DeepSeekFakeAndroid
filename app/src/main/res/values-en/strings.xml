@@ -1,0 +1,90 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">DeepSeek Assistant</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">DeepSeek Assistant</string>
+    <string name="new_conversation">New Conversation</string>
+    <string name="conversation_list">Conversation List</string>
+    <string name="search">Search</string>
+    <string name="export_chat">Export Chat History</string>
+    <string name="clear_messages">Clear Messages</string>
+    <string name="settings">Settings</string>
+    <string name="start_conversation">Start a conversation</string>
+    <string name="tap_settings_configure">Tap the settings icon to configure</string>
+    <string name="send_message">Send a message…</string>
+    <string name="api_key_required">API key required</string>
+    <string name="send">Send</string>
+    <string name="deep_thinking">Deep Thinking</string>
+
+    <!-- Conversation List -->
+    <string name="conversations">Conversations</string>
+    <string name="no_conversations_yet">No conversations yet</string>
+    <string name="tap_plus_new_conversation">Tap + to start a new conversation</string>
+    <string name="delete_conversation">Delete Conversation</string>
+    <string name="confirm_delete_conversation">Are you sure you want to delete \"%1$s\"?</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="just_now">Just now</string>
+
+    <!-- Search -->
+    <string name="search_messages">Search Messages</string>
+    <string name="search_in_messages">Search in messages…</string>
+    <string name="clear">Clear</string>
+    <string name="search_chat_history">Search your chat history</string>
+    <string name="no_results_found">No results found</string>
+    <string name="results_found">%1$d results found</string>
+    <string name="result_found">%1$d result found</string>
+
+    <!-- Settings -->
+    <string name="back">Back</string>
+    <string name="language">Language</string>
+    <string name="theme">Theme</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_system">System</string>
+    <string name="change">Change</string>
+    <string name="ai_provider">AI Provider</string>
+    <string name="provider_deepseek">DeepSeek</string>
+    <string name="provider_minimax">MiniMax</string>
+    <string name="model">Model</string>
+    <string name="web_search">Web Search</string>
+    <string name="enable_web_search">Enable web search for real-time information</string>
+    <string name="api_key">API Key</string>
+    <string name="api_key_minimax">API Key (from platform.minimax.io)</string>
+    <string name="enter_api_key">Enter your API key</string>
+    <string name="show">Show</string>
+    <string name="hide">Hide</string>
+    <string name="save_api_key">Save API Key</string>
+    <string name="update_api_key">Update API Key</string>
+    <string name="remove_api_key">Remove API Key</string>
+    <string name="current_status">Current Status</string>
+    <string name="provider">Provider</string>
+    <string name="api_key_status_configured">Configured</string>
+    <string name="api_key_status_not_set">Not set</string>
+
+    <!-- Chat ViewModel -->
+    <string name="new_chat">New Conversation</string>
+    <string name="searching_web">Searching the web…</string>
+    <string name="error_unknown">Unknown error</string>
+    <string name="untitled">Untitled</string>
+    <string name="conversation">Conversation</string>
+    <string name="user">User</string>
+    <string name="assistant">Assistant</string>
+    <string name="reasoning">Reasoning</string>
+
+    <!-- Errors -->
+    <string name="error_http">Error: %1$d - %2$s</string>
+    <string name="error_invalid_search">Invalid search arguments</string>
+    <string name="error_unknown_tool">Unknown tool: %1$s</string>
+    <string name="search_failed">Search failed: HTTP %1$d</string>
+    <string name="no_results">No results found</string>
+    <string name="search_error">Search error: %1$s</string>
+    <string name="search_results">Search Results</string>
+    <string name="no_search_results">No search results found for the query.</string>
+
+    <!-- Time -->
+    <string name="minutes_ago">%1$d minutes ago</string>
+    <string name="hours_ago">%1$d hours ago</string>
+    <string name="days_ago">%1$d days ago</string>
+</resources>

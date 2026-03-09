@@ -1,0 +1,90 @@
+<resources>
+    <!-- App name -->
+    <string name="app_name">DeepSeek 助手</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_title">DeepSeek 助手</string>
+    <string name="new_conversation">新建对话</string>
+    <string name="conversation_list">对话列表</string>
+    <string name="search">搜索</string>
+    <string name="export_chat">导出聊天记录</string>
+    <string name="clear_messages">清空消息</string>
+    <string name="settings">设置</string>
+    <string name="start_conversation">开始对话</string>
+    <string name="tap_settings_configure">点击设置图标进行配置</string>
+    <string name="send_message">发送消息…</string>
+    <string name="api_key_required">需要 API Key</string>
+    <string name="send">发送</string>
+    <string name="deep_thinking">深度思考</string>
+
+    <!-- Conversation List -->
+    <string name="conversations">对话</string>
+    <string name="no_conversations_yet">暂无对话</string>
+    <string name="tap_plus_new_conversation">点击 + 开始新对话</string>
+    <string name="delete_conversation">删除对话</string>
+    <string name="confirm_delete_conversation">确定要删除"%1$s"吗？</string>
+    <string name="delete">删除</string>
+    <string name="cancel">取消</string>
+    <string name="just_now">刚刚</string>
+
+    <!-- Search -->
+    <string name="search_messages">搜索消息</string>
+    <string name="search_in_messages">搜索消息…</string>
+    <string name="clear">清除</string>
+    <string name="search_chat_history">搜索聊天记录</string>
+    <string name="no_results_found">未找到结果</string>
+    <string name="results_found">找到 %1$d 条结果</string>
+    <string name="result_found">找到 %1$d 条结果</string>
+
+    <!-- Settings -->
+    <string name="back">返回</string>
+    <string name="language">语言</string>
+    <string name="theme">主题</string>
+    <string name="theme_dark">深色</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="change">更换</string>
+    <string name="ai_provider">AI 提供商</string>
+    <string name="provider_deepseek">DeepSeek</string>
+    <string name="provider_minimax">MiniMax</string>
+    <string name="model">模型</string>
+    <string name="web_search">网络搜索</string>
+    <string name="enable_web_search">启用联网搜索以获取实时信息</string>
+    <string name="api_key">API Key</string>
+    <string name="api_key_minimax">API Key (来自 platform.minimax.io)</string>
+    <string name="enter_api_key">输入 API Key</string>
+    <string name="show">显示</string>
+    <string name="hide">隐藏</string>
+    <string name="save_api_key">保存 API Key</string>
+    <string name="update_api_key">更新 API Key</string>
+    <string name="remove_api_key">删除 API Key</string>
+    <string name="current_status">当前状态</string>
+    <string name="provider">提供商</string>
+    <string name="api_key_status_configured">已配置</string>
+    <string name="api_key_status_not_set">未设置</string>
+
+    <!-- Chat ViewModel -->
+    <string name="new_chat">新对话</string>
+    <string name="searching_web">正在搜索网络…</string>
+    <string name="error_unknown">未知错误</string>
+    <string name="untitled">无标题</string>
+    <string name="conversation">对话</string>
+    <string name="user">用户</string>
+    <string name="assistant">助手</string>
+    <string name="reasoning">思考</string>
+
+    <!-- Errors -->
+    <string name="error_http">错误: %1$d - %2$s</string>
+    <string name="error_invalid_search">无效的搜索参数</string>
+    <string name="error_unknown_tool">未知工具: %1$s</string>
+    <string name="search_failed">搜索失败: HTTP %1$d</string>
+    <string name="no_results">未找到结果</string>
+    <string name="search_error">搜索错误: %1$s</string>
+    <string name="search_results">搜索结果</string>
+    <string name="no_search_results">未找到查询结果</string>
+
+    <!-- Time -->
+    <string name="minutes_ago">%1$d 分钟前</string>
+    <string name="hours_ago">%1$d 小时前</string>
+    <string name="days_ago">%1$d 天前</string>
+</resources>
